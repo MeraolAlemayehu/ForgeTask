@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#232B3E"/>
+      <stop offset="1" stop-color="#0B0D12"/>
+    </linearGradient>
+    <linearGradient id="forge" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#A89BFF"/>
+      <stop offset="0.55" stop-color="#8B7CFF"/>
+      <stop offset="1" stop-color="#42D9C8"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8B7CFF" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#42D9C8" stop-opacity="0.25"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#42D9C8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#42D9C8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="8" width="496" height="496" rx="112" fill="url(#tile)"/>
+  <rect x="9.5" y="9.5" width="493" height="493" rx="110.5" fill="none" stroke="url(#rim)" stroke-width="3"/>
+  <circle cx="352" cy="262" r="110" fill="url(#glow)"/>
+  <!-- F: stem, crown, arm -->
+  <rect x="146" y="120" width="68" height="272" rx="16" fill="url(#forge)"/>
+  <path d="M146 136a16 16 0 0 1 16-16h206a16 16 0 0 1 16 16v28a16 16 0 0 1-16 16H162a16 16 0 0 1-16-16z" fill="url(#forge)"/>
+  <rect x="146" y="232" width="128" height="60" rx="16" fill="url(#forge)"/>
+  <!-- spark struck from the arm -->
+  <path d="M352 222l12.5 28.5L393 263l-28.5 12.5L352 304l-12.5-28.5L311 263l28.5-12.5z" fill="#42D9C8"/>
+  <path d="M352 238l6 19 19 6-19 6-6 19-6-19-19-6 19-6z" fill="#F2F4F8" opacity="0.9"/>
+</svg>

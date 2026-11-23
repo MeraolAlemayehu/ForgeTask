@@ -1,0 +1,92 @@
+:root {
+  color-scheme: dark;
+  --bg: #0B0D12;
+  --bg-2: #121620;
+  --card: #171D29;
+  --elev: #1D2533;
+  --hover: rgba(255, 255, 255, 0.045);
+  --border: rgba(255, 255, 255, 0.07);
+  --border-strong: rgba(255, 255, 255, 0.13);
+
+  --accent: #8B7CFF;
+  --accent-2: #42D9C8;
+  --accent-ink: #0B0D12;
+  --accent-soft: rgba(139, 124, 255, 0.14);
+  --accent-glow: rgba(139, 124, 255, 0.55);
+
+  --text: #F2F4F8;
+  --text-2: #929BAD;
+  --text-3: #666F83;
+
+  --success: #35C98A;
+  --warning: #F5B94C;
+  --danger: #F06A78;
+  --success-soft: rgba(53, 201, 138, 0.14);
+  --warning-soft: rgba(245, 185, 76, 0.14);
+  --danger-soft: rgba(240, 106, 120, 0.14);
+
+  --p-low: #7C8AA5;
+  --p-medium: #42D9C8;
+  --p-high: #F5B94C;
+  --p-critical: #F06A78;
+
+  --s-backlog: #7C8AA5;
+  --s-todo: #8B7CFF;
+  --s-in_progress: #42D9C8;
+  --s-completed: #35C98A;
+  --s-cancelled: #666F83;
+
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 16px;
+  --r-xl: 20px;
+
+  --shadow-card: inset 0 1px 0 rgba(255, 255, 255, 0.035);
+  --shadow-pop: 0 24px 60px -12px rgba(0, 0, 0, 0.6), 0 0 0 1px var(--border-strong);
+
+  --font: "Geist Variable", "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --sidebar-w: 248px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #F3F4F9;
+  --bg-2: #FFFFFF;
+  --card: #FFFFFF;
+  --elev: #F0F2F8;
+  --hover: rgba(20, 24, 40, 0.045);
+  --border: rgba(20, 24, 40, 0.09);
+  --border-strong: rgba(20, 24, 40, 0.16);
+  --accent: #6A58F0;
+  --accent-soft: rgba(106, 88, 240, 0.12);
+  --accent-glow: rgba(106, 88, 240, 0.35);
+  --accent-ink: #FFFFFF;
+  --text: #141824;
+  --text-2: #586075;
+  --text-3: #8A93A6;
+  --success: #1FA971;
+  --warning: #C78512;
+  --danger: #D8445A;
+  --p-low: #6B7894;
+  --p-medium: #139E8F;
+  --p-high: #C78512;
+  --p-critical: #D8445A;
+  --shadow-card: 0 1px 2px rgba(20, 24, 40, 0.05);
+  --shadow-pop: 0 24px 60px -12px rgba(20, 24, 40, 0.25), 0 0 0 1px var(--border-strong);
+}
+
+[data-accent="teal"] {
+  --accent: #42D9C8;
+  --accent-2: #8B7CFF;
+  --accent-soft: rgba(66, 217, 200, 0.13);
+  --accent-glow: rgba(66, 217, 200, 0.45);
+  --accent-ink: #06201C;
+}
+[data-theme="light"][data-accent="teal"] {
+  --accent: #0E9F90;
+  --accent-2: #6A58F0;
+  --accent-soft: rgba(14, 159, 144, 0.12);
+  --accent-glow: rgba(14, 159, 144, 0.3);
+  --accent-ink: #FFFFFF;
+}

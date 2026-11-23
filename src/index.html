@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-accent="violet">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ForgeTask</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/global.css" />
+    <link rel="stylesheet" href="./styles/layout.css" />
+    <link rel="stylesheet" href="./styles/components.css" />
+    <link rel="stylesheet" href="./styles/dashboard.css" />
+    <link rel="stylesheet" href="./styles/tasks.css" />
+    <link rel="stylesheet" href="./styles/calendar.css" />
+    <link rel="stylesheet" href="./styles/analytics.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <img src="./assets/icons/logo.svg" alt="" />
+          <div class="name">Forge<em>Task</em></div>
+        </div>
+        <button class="search-trigger" id="open-search" type="button" aria-label="Search tasks">
+          <span id="search-icon"></span><span>Search tasks</span><kbd>Ctrl K</kbd>
+        </button>
+        <button class="btn btn-primary new-task" id="new-task" type="button">New task <kbd>Ctrl N</kbd></button>
+        <nav class="nav" id="nav" aria-label="Main"></nav>
+        <div class="sidebar-foot" id="sidebar-foot"></div>
+      </aside>
+      <main class="main" id="main" tabindex="-1"></main>
+    </div>
+    <div class="toasts" id="toasts" aria-live="polite"></div>
+    <script type="module" src="./scripts/app.js"></script>
+  </body>
+</html>

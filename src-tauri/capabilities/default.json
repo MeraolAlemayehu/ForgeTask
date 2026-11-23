@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Permissions for the main ForgeTask window. All application commands are implemented in Rust and registered explicitly.",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}
